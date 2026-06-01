@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-mta"
+version = "0.1.0"
+description = "A CLI and TUI tool to edit MP3 metadata and album art natively."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "mutagen",
+    "Pillow",
+    "textual"
+]
+
+[project.scripts]
+audio-mta = "audio_mta.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
